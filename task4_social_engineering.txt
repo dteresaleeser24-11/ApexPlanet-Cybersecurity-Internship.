@@ -1,0 +1,26 @@
+TASK 4: SOCIAL ENGINEERING AWARENESS
+
+Activity:
+Created a local phishing-awareness training webpage.
+
+Demonstration:
+1. Opened the training page in Firefox.
+2. Displayed common phishing warning signs.
+3. Demonstrated a safety-awareness alert.
+
+Warning signs covered:
+- Suspicious URLs
+- Unexpected attachments
+- Urgent or threatening messages
+- Requests for passwords or OTPs
+
+Prevention:
+- Verify the sender.
+- Check website addresses carefully.
+- Avoid unexpected attachments.
+- Never share passwords or OTPs.
+- Report suspicious messages.
+
+Result:
+A local awareness simulation was created successfully.
+No credentials were collected.

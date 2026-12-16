@@ -1,0 +1,49 @@
+TASK 1: PENETRATION TESTING METHODOLOGY
+
+Objective:
+Perform reconnaissance and service identification
+on the authorized Metasploitable2 lab machine.
+
+Target:
+192.168.56.102
+
+Tools Used:
+- Kali Linux
+- Nmap
+
+Activities Performed:
+
+1. Network Discovery:
+   Used Nmap to identify active hosts on the lab network.
+
+2. Service Detection:
+   Used Nmap service detection to identify running services
+   and their versions.
+
+3. Operating System Detection:
+   Performed OS detection to gather operating system information.
+
+4. TCP Port Scanning:
+   Scanned TCP ports to identify available services.
+
+5. UDP Port Scanning:
+   Performed UDP scanning to identify responding UDP services.
+
+Reports Generated:
+- nmap_service_report.txt
+- os_detection_report.txt
+- tcp_scan_report.txt
+- udp_scan_report.txt
+
+Result:
+Network reconnaissance and service identification
+were performed on the authorized lab target.
+
+Recommendation:
+- Close unnecessary ports.
+- Update outdated services.
+- Restrict access to exposed services.
+- Perform regular security assessments.
+
+Scope:
+Testing was performed in an isolated educational lab environment.

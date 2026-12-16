@@ -1,0 +1,44 @@
+TASK 2: METASPLOIT VULNERABILITY IDENTIFICATION
+
+Tool: Metasploit Framework
+Target: Metasploitable2 lab machine
+Module reviewed: exploit/unix/ftp/vsftpd_234_backdoor
+Related vulnerability: CVE-2011-2523
+
+Activities:
+1. Started the Metasploit console.
+2. Searched for VSFTPD-related modules.
+3. Identified the VSFTPD 2.3.4 module.
+4. Reviewed module information and required options.
+
+Finding:
+The module information identifies a known security issue associated
+with VSFTPD 2.3.4.
+
+Note:
+Module identification does not prove that the target is vulnerable.
+No exploit or reverse shell was executed.
+
+Recommendation:
+Use patched FTP software, remove unnecessary FTP services,
+and restrict network access.
+
+PRACTICAL DEMONSTRATION RESULTS
+
+1. Opened the Metasploit Framework console.
+2. Searched for VSFTPD-related modules.
+3. Identified the module:
+   exploit/unix/ftp/vsftpd_234_backdoor
+4. Reviewed the module using the info command.
+5. Identified the associated vulnerability:
+   CVE-2011-2523
+6. Confirmed that the module requires:
+   RHOSTS and RPORT (default 21).
+
+Finding:
+The Nmap scan identified VSFTPD 2.3.4 on the lab target.
+Metasploit identified a module associated with this version.
+
+Conclusion:
+Module information was reviewed for educational purposes.
+No exploit or payload was executed.

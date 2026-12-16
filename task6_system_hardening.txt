@@ -1,0 +1,49 @@
+TASK 6: SYSTEM HARDENING
+
+Activities:
+1. Reviewed enabled system services.
+2. Checked the SSH service status.
+3. Installed and configured UFW.
+4. Set the default incoming policy to deny.
+5. Set the default outgoing policy to allow.
+6. Enabled the firewall.
+7. Verified firewall status and configuration.
+
+Firewall Configuration:
+- Incoming traffic: Denied by default.
+- Outgoing traffic: Allowed by default.
+- Logging: Enabled (low).
+- Firewall status: Active.
+
+SSH:
+The SSH service was checked during the service review.
+
+Result:
+UFW was enabled successfully with restrictive
+default incoming traffic rules.
+
+Recommendation:
+- Keep the operating system updated.
+- Disable unnecessary services only after reviewing dependencies.
+- Use strong authentication.
+- Review firewall rules regularly.
+
+ADDITIONAL PRACTICAL RESULTS
+
+SSH Service Review:
+- SSH server is installed.
+- Service status: inactive (dead).
+- Startup configuration: disabled.
+
+Enabled Services Review:
+- Reviewed enabled system services.
+- Total enabled service unit files displayed: 22.
+- UFW service was listed as enabled.
+- NetworkManager was listed as enabled.
+
+Security Observation:
+Unnecessary remote-access services should remain disabled.
+Services should be reviewed before changing their configuration.
+
+Result:
+SSH status and enabled system services were inspected.
